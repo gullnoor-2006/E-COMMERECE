@@ -1,0 +1,49 @@
+{% extends 'base.html'%}
+
+{% block content %}
+
+<nav class="navbar">
+        <a href="{% url 'abaya' %}">abaya</a>
+        <a href="{% url 'dress' %}">dress</a>
+        <a href="{% url 'laptop' %}">laptop</a>
+        <a href="{% url 'about' %}">about</a>
+        <a href="{% url 'contact' %}">contact</a>
+        <a href="{% url 'cart' %}">cart</a>
+        <a href="{% url 'checkout' %}">checkout</a>
+</nav>
+        
+
+<h1>Welcome to Luxe and logic!</h1>
+<h2>Abayas , Dresses and Laptops</h2>
+<p>Find your favourite products here!</p>
+<h2>Our categories:</h2>
+
+<div>
+    <h3>Abayas</h3>
+    <p>Beautiful abayas for every occasion.</p>
+</div>
+<div>
+        <h3>Laptops</h3>
+        <p>Explore laptops for study and work</p>
+</div>
+<div>
+        <h3>Dresses</h3>
+        <p>Explore dresses for every occasion</p>
+</div>
+        <a href="/login/">Login here</a>
+<br>
+        <a href="/register/">Register here</a>
+
+{% endblock %}
+        
+
+      
+
+
+
+ 
+
+
+
+ 
+        

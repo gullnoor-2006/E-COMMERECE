@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Login here</h1>
+<div class="login mt-5">
+<form class="form-box" method="POST">
+    {% csrf_token %}
+    <input type="username" name="username" placeholder="enter username">
+        <br><br>
+    <input type="password" name="password" placeholder="enter password">
+        <br><br>
+    <input type="first_name" name="first_name" placeholder="enter first_name">
+        <br><br>
+    <input type="sec_name" name="sec_name" placeholder="enter sec_name">
+        <br><br>
+        
+        <button type="submit">login</button>
+        <br><br>
+        <a href="/register/">Create Account</a>
+
+</form>
+
+</div>
+{% endblock %}
+

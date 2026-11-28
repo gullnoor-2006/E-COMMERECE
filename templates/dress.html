@@ -1,0 +1,35 @@
+{% extends 'base.html'%}
+
+{% block content %}
+
+<div class="dress mt-5">
+    <h2>DRESSES HERE</h2>
+        
+                {% for product in products %}
+                {% if product.category|lower == 'dress' %}
+                <div class="products">
+        <img src="{{product.image.url}}" alt="{{product.name}}" width="200">
+        
+        <h3>{{product.name}}</h3>
+
+        <p>Category:{{product.category}}</p>
+        <p>price: Rs.{{product.price}}</p>
+        <form method='POST'
+        action="{% url 'add_to_cart' %}">
+        {% csrf_token %}
+        
+        <input type="hidden" name="product_id" value="{{product.id}}">
+        
+        <button type="submit">Add to cart</button>
+
+</form>
+
+        
+
+       
+</div>
+{% endif %}
+{% endfor %}
+<a href="{% url 'laptop' %}">NEXT</a>
+</div>
+{% endblock %}

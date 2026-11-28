@@ -1,0 +1,26 @@
+{% extends 'base.html'%}
+
+{% block content %}
+<div class="checkout mt-5">
+<form method="POST"
+action="{% url 'checkout' %}">
+    {% csrf_token %}
+    <h1>Checkout</h1>
+{% for product in products %}
+
+<h3>{{product.name}}</h3>
+<p>Price:{{product.price}}</p>
+{% empty %}
+<p>empty cart</p>
+{% endfor %}
+<h2>total:{{total}}</h2>
+
+    <input type="text" name="name" placeholder="name">
+    <input type="text" name="address" placeholder="address">
+    <input type="text" name="phone" placeholder="phone">
+    <button type="submit">order place</button>
+</form>
+<a href="{% url 'contact' %}">NEXT</a>
+</div>
+
+{% endblock %}

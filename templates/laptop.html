@@ -1,0 +1,43 @@
+{% extends 'base.html'%}
+
+{% block content %}
+
+<div class="laptop mt-5">
+    <h2>LAPTOPS HERE</h2>
+        
+               
+                {% for product in products %}
+                {% if product.category|lower == 'laptop' %}
+                <div class="products">
+        <img src="{{product.image.url}}" alt="{{product.name}}" width="200">
+        
+        <h3>{{product.name}}</h3>
+        <p>Generation:{{product.generation}}</p>
+
+        <p>Processor:{{product.processor}}</p>
+
+        <p>RAM:{{product.ram}}</p>
+
+         <p>Storage:{{product.storage}}</p>
+
+        <p>Category:{{product.category}}</p>
+        <p>price: Rs.{{product.price}}</p>
+        <form method='POST'
+        action="{% url 'add_to_cart' %}">
+        {% csrf_token %}
+        
+        <input type="hidden" name="product_id" value="{{product.id}}">
+        
+        <button type="submit">Add to cart</button>
+
+</form>
+
+
+        
+</div>
+{% endif %}
+{% endfor %}
+<a href="{% url 'cart' %}">NEXT</a>
+
+</div>
+{% endblock %}

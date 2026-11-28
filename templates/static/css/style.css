@@ -1,0 +1,58 @@
+.form-box{
+    background-color: white;
+    width:400px;
+    margin:40px auto;
+    padding:30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0,2);
+}
+.form-box input{
+    width:90%
+}
+.navbar{
+    background-color: purple;
+    padding:15px;
+}
+.navbar a{
+    color:white;
+    margin:10px;
+
+}
+.navbar a:hover{
+    color:yellow;
+}
+.about-page{
+    background-color: lightblue !important;
+    padding:50px;
+}
+button{
+    background-color: white;
+}
+.contact{
+    background-color: pink;
+    padding:50px;
+}
+.login{
+    background-color: pink;
+     padding:30px;
+}
+.abaya{
+    background-color:burlywood;
+     padding:30px;
+}
+.dress{
+    background-color:burlywood;
+     padding:30px;
+}
+.laptop{
+    background-color:burlywood;
+     padding:30px;
+}
+.cart{
+    background-color:rgb(212, 172, 111);
+     padding:30px;
+}
+.checkout{
+    background-color:bisque;
+     padding:30px;
+}

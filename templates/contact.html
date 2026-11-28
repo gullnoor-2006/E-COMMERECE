@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="contact mt-5">
+    <h1>Contact Us</h1>
+    <form class="form-box mx-auto shadow-lg" method="POST">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label>Name</label>
+        <input type="text" name="name"  placeholder="your name">
+        </div>
+        <br>
+        <div class="mb-3">
+            <label>email</label>
+            <input type="email" name="email" placeholder="enter email">
+        </div>
+        <br>
+        <div class="mb-3">
+            <label>message</label>
+            <textarea name="message" placeholder="your message"></textarea>
+        </div>
+        <br>
+        
+        <button type="submit">send</button>
+</form>
+<a href="{% url 'laptop' %}">back</a>
+</div>
+
+{% endblock %}
